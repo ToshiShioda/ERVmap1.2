@@ -1,0 +1,45 @@
+## ERVmap2 configuration (ERVmap2.yaml) ##
+
+# Specify working directory where result files/directories will be stored.
+working_directory: /Volumes/ORANGE/ERVmap2_data
+
+# Specify directory containing input fastq files.
+input_fastq_directory: /Volumes/ORANGE/ERVmap2_data/fastq
+
+# If a STAR genome is available, specify its directory.
+# Note that the option --sjdbOverhang should be <length of fastq single read> - 1.
+STAR_genome_directory: /Volumes/ORANGE/ERVmap2_data/STARgenome
+
+# If you need to build a new STAR genome, specify the necessary files here.
+genome_fasta_file: /Users/toshishioda/genomeReferences/hg38/STARgenome_hg38_input_reference_files/Homo_sapiens.GRCh38.dna.primary_assembly.fa
+genome_gtf_file: /Users/toshishioda/genomeReferences/hg38/STARgenome_hg38_input_reference_files/Homo_sapiens.GRCh38.81.selected.gtf
+input_fastq_read_length: 75
+
+# Specify bed file listing ERVs with coordinates and IDs.
+ERV_list: /Users/toshishioda/GitHub/ERVmap2/dat/HERVlists/ERVmap2_hg38_HERVlist.bed
+
+# List sizes of chromosomes in the genome.
+chromosome_sizes: /Users/toshishioda/GitHub/ERVmap2/dat/ChromosomeSizes/Human_hg38_chromosome_sizes.txt
+
+# Speify other biological parameters.
+sex: male # male, female, or mix
+reference_genome: HG38 # Select from MM9, MM10, MM39, HG19, HG38, HS1
+
+# Specify locations of dependencies.
+trim_galore: /Users/toshishioda/miniforge3/envs/ERVmap2/bin/trim_galore
+fastQC: /Users/toshishioda/miniforge3/envs/ERVmap2/bin/fastqc
+R: /Users/toshishioda/miniforge3/envs/ERVmap2/bin/R
+STAR: /opt/homebrew/bin/star
+sambamba: /opt/homebrew/bin/sambamba
+bedtools: /Users/toshishioda/miniforge3/envs/ERVmap2/bin/bedtools
+deeptools: /Users/toshishioda/miniforge3/envs/deeptools/bin/deeptools
+
+# Configure multicore (thread) numbers of dependencies.
+trim_galore_multicore: 32 # Specify TrimGalore mulicore size (suggested=32)
+fastQC_multicore: 16 # Specify fastQC mulicore size (suggested=8)
+STAR_genome_build_multicore: 16 # Specify STAR genome build mulicore size (suggested=16)
+STAR_run_multicore: 20 # Specify STAR run mulicore size (suggested=20)
+sambamba_memory: 32 # Specify sambamba memory size in gigabytes (suggested=32)
+sambamba_multicore: 16 # Specify sambamba multicore size (suggested=16)
+sambamba_hash_table_size: 4000000 # Specify sambamba hash table size for markdup (suggested=4000000)
+sambamba_overflow_list_size: 600000 # Specify sambamba overflow list size for markdup (suggested=600000)
