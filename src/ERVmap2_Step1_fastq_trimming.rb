@@ -73,7 +73,7 @@ fastQCcommand = "#{$parameters["fastQC"]} --threads #{$parameters["fastQC_multic
 
 # Moving fastQC outputs to trimmed_fastQC directory
 # Creating the output directory
-Dir.mkdir(FQOUTDIR}) unless Dir.exist?(FQOUTDIR})
+Dir.mkdir(FQOUTDIR) unless Dir.exist?(FQOUTDIR)
 puts "Moving trim_galore and fastQC report files to #{FQOUTDIR} directory."
 FileUtils.mv(Dir.glob("#{TGOUTDIR}/*.html"), "#{FQOUTDIR}")
 FileUtils.mv(Dir.glob("#{TGOUTDIR}/*.zip"), "#{FQOUTDIR}")

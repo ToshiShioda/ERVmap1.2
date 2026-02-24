@@ -67,12 +67,16 @@ dedupbamfiles = Dir.glob("#{DEDUPBAMDIR}/*.dedup.bam")
 # Create bedtools bamCoverage command template
 bamCoverage_command_tmp = "bamCoverage --binSize 10 --numberOfProcessors max --normalizeUsing RPGC --outFileFormat bigwig "
 
+puts "Reference genome = #{$parameters["reference_genome"]}\nGenome size = #{genomesize}" 
 bamCoverage_command_tmp += "--effectiveGenomeSize #{genomesize} "
 
-if $parameters["sex"] == "male"
-  bamCoverage_command_tmp += "--ignoreForNormalization chrM chrX "
-else
+puts "Sex = #{$parameters["sex"]}"
+if $parameters["sex"] == "female"
+  puts "Ignoring chrM from normaliztion."
   bamCoverage_command_tmp += "--ignoreForNormalization chrM "
+else
+  puts "Ignoring chrM and chrX from normaliztion."
+  bamCoverage_command_tmp += "--ignoreForNormalization chrM chrX "
 end
 
 # Loop

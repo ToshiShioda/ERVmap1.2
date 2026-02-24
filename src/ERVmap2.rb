@@ -57,43 +57,43 @@ sambamba_multicore
 =end
 
 # Initialize the system. Global parameters are loaded here.
-require "./ERVmap2_Step0_system_initialize.rb"
+require "./ERVmap2_Step0_system_initializer.rb"
 
 # Step 1: Trimming adaptors and low quality regions using trimGalore.
-# require "./ERVmap2_Step1_fastq_trimming.rb"
+require "./ERVmap2_Step1_fastq_trimming.rb"
 
 # Step 2: Aligning trimmed reads to a reference genome using STAR.
-# require "./ERVmap2_Step2_align.rb"
+require "./ERVmap2_Step2_align.rb"
 
 # Step 3: Sort raw BAM files using sambamba.
-# require "./ERVmap2_Step3_sort.rb"
+require "./ERVmap2_Step3_sort.rb"
 
 # Step 4: Extract uniquely mapped reads using sambamba.
-# require "./ERVmap2_Step4_uniq.rb"
+require "./ERVmap2_Step4_uniq.rb"
 
 # Step 5: Deduplicate uniquely mapped reads using sambamba.
-# require "./ERVmap2_Step5_dedup.rb"
+require "./ERVmap2_Step5_dedup.rb"
 
 # Step 6: FlagStat evaluation of dedup BAM files using sambamba.
-# require "./ERVmap2_Step6_flagstat.rb"
+require "./ERVmap2_Step6_flagstat.rb"
 
 # Step 7: Count viral RNA in dedup BAM files using bedtools coverage.
-# require "./ERVmap2_Step7_count.rb"
+require "./ERVmap2_Step7_count.rb"
 
 # Step 8: Consolidating .ERVcnt.txt files into a single tab-delimited text file.
-# require "./ERVmap2_Step8_consolidate.rb"
+require "./ERVmap2_Step8_consolidate.rb"
 
 # Step 9: TMM normalization of raw ERV counts.
-# require "./ERVmap2_Step9_normalization.rb"
+require "./ERVmap2_Step9_normalization.rb"
 
 # Step 10: Generate TMM-normalized normERVcnt.txt files.
-# require "./ERVmap2_Step10_TMM_normalization_of_each_ERVcounts.rb"
+require "./ERVmap2_Step10_TMM_normalization_of_each_ERVcounts.rb"
 
 # Step 11: Consolidating norm.ERVcnt.txt files into a single tab-delimited text file.
 require "./ERVmap2_Step11_consolidate_normalized_ERVcnt.rb"
 
 # Step 12: Converting uniquely mapped, deduped BAM files to normalized bigWig files.
-# require "./ERVmap2_Step12_bigWig.rb"
+require "./ERVmap2_Step12_bigWig.rb"
 
 
 puts "\n**** ERVmap2 completed! ****"
