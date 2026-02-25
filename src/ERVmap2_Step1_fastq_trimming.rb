@@ -77,7 +77,7 @@ Dir.mkdir(FQOUTDIR) unless Dir.exist?(FQOUTDIR)
 puts "Moving trim_galore and fastQC report files to #{FQOUTDIR} directory."
 FileUtils.mv(Dir.glob("#{TGOUTDIR}/*.html"), "#{FQOUTDIR}")
 FileUtils.mv(Dir.glob("#{TGOUTDIR}/*.zip"), "#{FQOUTDIR}")
-FileUtils.mv(Dir.glob("#{TGOUTDIR}*.txt"), "#{FQOUTDIR}")
+FileUtils.mv(Dir.glob("#{TGOUTDIR}/*.txt"), "#{FQOUTDIR}")
 
 # Completing Step 1: Trimming.
 puts "\n\n >>> ERVmap2 Step 1: Trimming completed. <<<\n\n"
