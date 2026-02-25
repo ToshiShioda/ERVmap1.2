@@ -16,7 +16,7 @@ genome_gtf_file: /Users/toshishioda/genomeReferences/hg38/STARgenome_hg38_input_
 input_fastq_read_length: 75
 
 # Specify bed file listing ERVs with coordinates and IDs.
-ERV_list: /Users/toshishioda/GitHub/ERVmap2/dat/HERVlists/ERVmap2_hg38_HERVlist.bed
+ERV_list: /Users/toshishioda/GitHub/ERVmap2/dat/HERVlists/Original_ERVmap_HERV_LIST/ERVmap2_hg38_original_HERVlist.bed
 
 # List sizes of chromosomes in the genome.
 chromosome_sizes: /Users/toshishioda/GitHub/ERVmap2/dat/ChromosomeSizes/Human_hg38_chromosome_sizes.txt
