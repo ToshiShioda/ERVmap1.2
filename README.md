@@ -47,3 +47,14 @@ brew install sambamba
 
 Bioconda or Homebrew package of STAR (rna-star in Homebrew) may not correctly support multicore runs.
 We recommend to compile STAR from the source codes downloaded from https://github.com/alexdobin/STAR.
+
+## ERVmap2 run
+1. Create an ERVmap2 output directory (e.g., ERVmap2_data).
+
+2. Copy input raw fastq files (Illumina paired-end) in a directory within the ERVmap2 output directory (e.g., ERVmap2_data/fastq/).
+
+3. Install all dependencies listed above. Make sure that the dependencies are fully functional with multicore support in the local hardware and OS.
+
+4. Configure an ERVmap2 run with the /dat/ERVmap2.yaml file. You may leave "STAR_genome_directory" blank if you provide "genome_fasta_file" and "genome_gtf_file" so that ERVmap2 generates a new STAR genome. Alternatively, if you provide pre-generated "STAR_genome_directory," you do not need to provide "genome_fasta_file" and "genome_gtf_file."
+
+5. Run ERVmap2 using the shell script /src/ERVmap2_run.sh.
