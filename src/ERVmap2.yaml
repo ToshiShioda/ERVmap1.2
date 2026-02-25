@@ -29,7 +29,7 @@ reference_genome: HG38 # Select from MM9, MM10, MM39, HG19, HG38, HS1
 trim_galore: /Users/toshishioda/miniforge3/envs/ERVmap2/bin/trim_galore
 fastQC: /Users/toshishioda/miniforge3/envs/ERVmap2/bin/fastqc
 R: /Users/toshishioda/miniforge3/envs/ERVmap2/bin/R
-STAR: /opt/homebrew/bin/star
+STAR: /usr/local/bin/STAR
 sambamba: /opt/homebrew/bin/sambamba
 bedtools: /Users/toshishioda/miniforge3/envs/ERVmap2/bin/bedtools
 deeptools: /Users/toshishioda/miniforge3/envs/deeptools/bin/deeptools

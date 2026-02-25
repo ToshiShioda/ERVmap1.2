@@ -41,9 +41,9 @@ conda activate ERVmap2
 To stop the ERVmap2 conda environment, type
 conda deactivate
 
-Bioconda packages of STAR or sambamba for mac osx may not work. You can install sambamba and STAR using homebrew:
+Bioconda package of sambamba for mac osx may not work. You can install sambamba using Homebrew:
 brew update
 brew install sambamba
-brew install rna-star # Note that the package name of the STAR aligner is rna-star -- not STAR.
 
-
+Bioconda or Homebrew package of STAR (rna-star in Homebrew) may not correctly support multicore runs.
+We recommend to compile STAR from the source codes downloaded from https://github.com/alexdobin/STAR.
