@@ -1,0 +1,157 @@
+Received: from MWHPR04MB0944.namprd04.prod.outlook.com (2603:10b6:300:129::17)
+ by MWHPR04MB0304.namprd04.prod.outlook.com with HTTPS via
+ MWHPR21CA0031.NAMPRD21.PROD.OUTLOOK.COM; Fri, 3 Jul 2020 22:41:29 +0000
+Received: from MWHPR04MB0304.namprd04.prod.outlook.com (2603:10b6:300:e::7) by
+ MWHPR04MB0944.namprd04.prod.outlook.com (2603:10b6:301:3d::26) with Microsoft
+ SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.3131.21; Fri, 3 Jul 2020 22:41:27 +0000
+Received: from MWHPR04MB0304.namprd04.prod.outlook.com
+ ([fe80::eca3:5cde:80f4:a2db]) by MWHPR04MB0304.namprd04.prod.outlook.com
+ ([fe80::eca3:5cde:80f4:a2db%7]) with mapi id 15.20.3153.028; Fri, 3 Jul 2020
+ 22:41:27 +0000
+From: "Shioda, Toshi" <SHIODA@HELIX.MGH.HARVARD.EDU>
+To: "Kobayashi, Misato" <MKOBAYASHI5@mgh.harvard.edu>
+Subject: A document explaining HERV-gene distances: Reminder
+Thread-Topic: A document explaining HERV-gene distances: Reminder
+Thread-Index: AQHWUYsWr8MuoFNk+0uqj1sVQU/+cA==
+Date: Fri, 3 Jul 2020 22:41:27 +0000
+Message-ID: <5E4371D7-E8DD-4C64-A33F-4B84B77ED838@helix.mgh.harvard.edu>
+References: <65A953EE-FAFB-4FDD-AC3F-7E71FEF5E382@mgh.harvard.edu>
+In-Reply-To: <65A953EE-FAFB-4FDD-AC3F-7E71FEF5E382@mgh.harvard.edu>
+Accept-Language: en-US
+Content-Language: en-US
+X-MS-Exchange-Organization-AuthAs: Internal
+X-MS-Exchange-Organization-AuthMechanism: 04
+X-MS-Exchange-Organization-AuthSource: MWHPR04MB0304.namprd04.prod.outlook.com
+X-MS-Exchange-Organization-ComplianceLabelId:
+	7ad1f57e-0e6d-4667-812e-a3d7b7ff218e
+X-MS-Has-Attach:
+X-MS-Exchange-Organization-Network-Message-Id:
+	0ff6bf92-f381-4cf0-18cd-08d81fa23907
+X-MS-Exchange-Organization-SCL: -1
+X-MS-TNEF-Correlator:
+X-MS-Exchange-Organization-RecordReviewCfmType: 0
+x-originating-ip: [2601:19c:4800:d100:6119:ac7c:91c5:f1f7]
+x-ms-publictraffictype: Email
+authentication-results: mgh.harvard.edu; dkim=none (message not signed)
+ header.d=none;mgh.harvard.edu; dmarc=none action=none
+ header.from=HELIX.MGH.HARVARD.EDU;
+x-ms-office365-filtering-correlation-id: 0ff6bf92-f381-4cf0-18cd-08d81fa23907
+x-ms-traffictypediagnostic: MWHPR04MB0944:
+x-ms-oob-tlc-oobclassifiers: OLM:8882;
+x-forefront-antispam-report:
+	CIP:255.255.255.255;CTRY:;LANG:en;SCL:-1;SRV:;IPV:NLI;SFV:SKI;H:MWHPR04MB0304.namprd04.prod.outlook.com;PTR:;CAT:NONE;SFTY:;SFS:;DIR:INB;SFP:;
+x-microsoft-antispam: BCL:0;
+x-ms-exchange-antispam-messagedata:
+	2otRVjS4c/lo+yPviomHYFMCw2ba0/vIr8QyqBtd25+yiNAHsJv7jKlLszZra0HzjW1l4/FaC3xYnIr03uh2Qb92dYyE++rxT5hEn59anu3VHWz7M1al7Xi3qL+h5rW9bx2z65SrgN3FWzmndSDKGsr4FFymFrozSc2g9nqaiAiwGFEJ2eUsfGyQ0F1wjRg4VQo/RALMbs2BW/j9BosfRfRMWgQMQ+wxfuwoMcB1QD3jGTjy+vIHwYDPfRAwfxf6gPH+8cOCLW+PDDhmBt598M22vYitTZU11ZYUkucKt1BPwWfoxJ7phBbgoYodvj/tul+XIkuqU0tGWh0NuWFxpkF97rP6yithXNRvgmjkYHpRwfpxkaMgu74d1uZU9NH5XM753SHKFrfy0vKHB4Tfb9iDiGrNS6RlEyUdGscY6FPmWbzIcmPwJW+Fmw6wSeA1dKwHw/M9l2yQt5O8V3QniRXabRsMgVHm9/4RT1161LVT6v6Ro3sf6bNzKQK7FoU0p9uHZe++8UX3FpVAstKzg0WM99FSbIajiLXOS0J+0u1MIXOquGLJuPG/2EVQ95dI
+x-ms-exchange-transport-forked: True
+x-ms-exchange-crosstenant-originalarrivaltime: 03 Jul 2020 22:41:27.2655 (UTC)
+x-ms-exchange-crosstenant-fromentityheader: Hosted
+x-ms-exchange-crosstenant-id: 720edb1f-5c4e-4043-8141-214a63a7ead5
+x-ms-exchange-crosstenant-network-message-id:
+	0ff6bf92-f381-4cf0-18cd-08d81fa23907
+x-ms-exchange-crosstenant-mailboxtype: HOSTED
+x-ms-exchange-crosstenant-userprincipalname:
+	El8AjpbPrNkyKITlYcG0xlPxxkr0htJccVdAuTAg6EsuyOKZYFCJ/eAaYwuVbCQPpqyGl+Y29/51X1yHH5GHGNeACBMyaI20Z3EHLvQFR0c=
+x-ms-exchange-transport-crosstenantheadersstamped: MWHPR04MB0944
+x-ms-exchange-transport-endtoendlatency: 00:00:02.0381598
+x-ms-exchange-processed-by-bccfoldering: 15.20.3153.028
+x-mailer: Apple Mail (2.3608.80.23.2.2)
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(750128)(520011016)(706158)(944506458)(944626604);
+X-Microsoft-Antispam-Message-Info:
+	TDGlZA2L/er+YDVgIfNpYqVCT+JgIfSSoStzbg5VzXuzhdiWfjFxtwkmG8bjYLY6jseki+ilTbw8mjL72tcK7/8KJBip/QOnstfUeRmJoPuWTwZg7ZkNHDggr5Lo1CF3DpYQQAVwvzzwvtx7/j4P9a7wqvglOYXCZ1Yv5rVVMkiepklqjraw7d5kfriO2fVNwNk7U6iQ9QuCRoL8OCi6iPhAVxWzNp+0irvcpkqLOwuNAWJFDfeBwq/5T1R4glHlXlyINLU6F2vkSjNnpeJKBupxRtk6IJY69yC+dz48l5ncU22EHjQ121xDcqifOSP+KlXMb1mL2HoAosFhq4ReB29x2cxExKCPyDob6VTror1yPsVbZOENAP3Q3BEfnkEdqZICULrrVq3oIWZwWe0aniygjosLI19eRLjYyzUQjFU=
+Content-Type: multipart/alternative;
+	boundary="_000_5E4371D7E8DD4C64A33F4B84B77ED838helixmghharvardedu_"
+MIME-Version: 1.0
+
+--_000_5E4371D7E8DD4C64A33F4B84B77ED838helixmghharvardedu_
+Content-Type: text/plain; charset="us-ascii"
+
+Dear Mili,
+
+I am writing to remind you that you are supposed to create a document that explains how you identified genes nearby human endogenous retroviruses (HERVs) and how you calculated distances between HERVs and such genes in your EXCEL sheet ERVmap2.ver57_060120.xlsx. This request was made during our online meeting on June 12th, which was almost three weeks ago.
+
+Toshi
+
+
+On Jun 12, 2020, at 10:01 PM, Kobayashi, Misato <MKOBAYASHI5@mgh.harvard.edu<mailto:MKOBAYASHI5@mgh.harvard.edu>> wrote:
+
+Hi Toshi,
+
+Thank you for taking your time to have a meeting.
+The following URL is about palindromic sequence.
+
+https://en.wikipedia.org/wiki/Palindromic_sequence
+
+On the 6th page of the following URL, the relation with HERV is written.
+
+https://www.jstage.jst.go.jp/article/jmor/30/4/30_135/_pdf
+
+Thank you,
+
+Mili
+
+
+--_000_5E4371D7E8DD4C64A33F4B84B77ED838helixmghharvardedu_
+Content-Type: text/html; charset="us-ascii"
+Content-ID: <DCE5AD627404644AB4945CE28A6607DA@namprd04.prod.outlook.com>
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=us-ascii">
+</head>
+<body style="word-wrap: break-word; -webkit-nbsp-mode: space; line-break: after-white-space;" class="">
+Dear Mili,
+<div class=""><br class="">
+</div>
+<div class="">I am writing to remind you that you are supposed to create a document that explains how you identified genes nearby human endogenous retroviruses (HERVs) and how you calculated distances between HERVs and such genes in your EXCEL sheet ERVmap2.ver57_060120.xlsx.
+ This request was made during our online meeting on June 12th, which was almost three weeks ago.</div>
+<div class=""><br class="">
+</div>
+<div class="">Toshi</div>
+<div class=""><br class="">
+<div><br class="">
+<blockquote type="cite" class="">
+<div class="">On Jun 12, 2020, at 10:01 PM, Kobayashi, Misato &lt;<a href="mailto:MKOBAYASHI5@mgh.harvard.edu" class="">MKOBAYASHI5@mgh.harvard.edu</a>&gt; wrote:</div>
+<br class="Apple-interchange-newline">
+<div class="">
+<div class="WordSection1" style="page: WordSection1; caret-color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-caps: normal; font-weight: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+Hi Toshi,<o:p class=""></o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+<o:p class="">&nbsp;</o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+Thank you for taking your time to have a meeting.<o:p class=""></o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+The following URL is about palindromic sequence.<o:p class=""></o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+<o:p class="">&nbsp;</o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+<a href="https://en.wikipedia.org/wiki/Palindromic_sequence" style="color: rgb(5, 99, 193); text-decoration: underline;" class="">https://en.wikipedia.org/wiki/Palindromic_sequence</a><o:p class=""></o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+<o:p class="">&nbsp;</o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+On the 6th page of the following URL, the relation with HERV is written.<o:p class=""></o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+<o:p class="">&nbsp;</o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+<a href="https://www.jstage.jst.go.jp/article/jmor/30/4/30_135/_pdf" style="color: rgb(5, 99, 193); text-decoration: underline;" class="">https://www.jstage.jst.go.jp/article/jmor/30/4/30_135/_pdf</a><o:p class=""></o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+<o:p class="">&nbsp;</o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+Thank you,<span class="Apple-converted-space">&nbsp;</span><o:p class=""></o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+<o:p class="">&nbsp;</o:p></div>
+<div style="margin: 0in 0in 0.0001pt; font-size: 11pt; font-family: Calibri, sans-serif;" class="">
+Mili</div>
+</div>
+</div>
+</blockquote>
+</div>
+<br class="">
+</div>
+</body>
+</html>
+
+--_000_5E4371D7E8DD4C64A33F4B84B77ED838helixmghharvardedu_--
