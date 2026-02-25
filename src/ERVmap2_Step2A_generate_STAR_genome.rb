@@ -66,7 +66,7 @@ end
 puts "Input fastq read length (single read): #{$parameters["input_fastq_read_length"]}"
 
 sjdOverhangValue = $parameters["input_fastq_read_length"].to_i - 1
-puts "Creating a STAR genome:#{$parameters["working_directory"]}/STARgenome"
+puts "Creating a STAR genome: #{$parameters["working_directory"]}/STARgenome"
 
 # Constructing STAR command
 starGGcommand = "#{$parameters["STAR"]} --runMode genomeGenerate "
@@ -85,7 +85,10 @@ starGGcommand += "--genomeFastaFiles #{$parameters["genome_fasta_file"]} "
 starGGcommand += "--sjdbGTFfile #{$parameters["genome_gtf_file"]} "
 
 # Specifying the sjdb overhand value.
-starGGcommand += "--sjdbOverhang #{sjdOverhangValue}"
+starGGcommand += "--sjdbOverhang #{sjdOverhangValue} "
+
+# Specifying the location of log files.
+starGGcommand += "--outFileNamePrefix #{$parameters["working_directory"]}"
 
 # Executing the STAR genome generation command.
 `#{starGGcommand}`
