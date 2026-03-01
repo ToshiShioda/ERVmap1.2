@@ -58,7 +58,7 @@ rawbamfiles.each do |bam|
   sortcommand = "#{$parameters["sambamba"]} sort -m #{$parameters["sambamba_memory"]}GB \
   -t #{$parameters["sambamba_multicore"]} \
   --out=#{outbam} #{bam} 2> /dev/null"
-  # puts "Sorting: #{bam}"
+  puts "Sorting: #{bam}"
   `#{sortcommand}`
 end
 

@@ -57,7 +57,7 @@ dedupbamfiles = Dir.glob("#{DEDUPBAMDIR}/*.dedup.bam")
 # Loop
 dedupbamfiles.each do |dedup_bam|
     sample_name = get_sample_name(dedup_bam)
-    puts "Counting ERVs in #{sample_name}"
+    # puts "Counting ERVs in #{sample_name}"
     countcommand = "#{$parameters["bedtools"]} coverage \
     -b #{dedup_bam} \
     -a #{$parameters["ERV_list"]} \

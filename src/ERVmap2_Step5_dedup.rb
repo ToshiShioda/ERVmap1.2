@@ -81,7 +81,7 @@ uniqbamfiles.each do |bam|
   --hash-table-size=#{$parameters["sambamba_hash_table_size"]} \
   --overflow-list-size=#{$parameters["sambamba_overflow_list_size"]} \
   #{bam} #{outbam} 2> /dev/null"
-  # puts "Deduplicating uniquely mapped reads: #{bam}"
+  puts "Deduplicating uniquely mapped reads: #{bam}"
   `#{dedupcommand}`
   
   # Deleting temporary data directory

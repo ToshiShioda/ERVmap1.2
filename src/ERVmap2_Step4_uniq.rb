@@ -60,7 +60,7 @@ sortedbamfiles.each do |bam|
   -t #{$parameters["sambamba_multicore"]} \
   -h -f bam -F \"#{FILTER}\" \
   -o #{outbam} #{bam} 2> /dev/null"
-  # puts "Extracting uniquely mapped reads: #{bam}"
+  puts "Extracting uniquely mapped reads: #{bam}"
   `#{uniqcommand}`
 end
 

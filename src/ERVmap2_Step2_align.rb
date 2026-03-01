@@ -124,7 +124,7 @@ starCommandTemplate += "--outSAMtype BAM Unsorted "
 r1_fastqs.each do |r1_fastq|
   sample_name = get_sample_name(r1_fastq)
   r2_fastq = r1_fastq.sub 'R1_val_1', 'R2_val_2'
-  puts "Aligning paired end reads: #{r1_fastq} #{r2_fastq}"
+  # puts "Aligning paired end reads: #{r1_fastq} #{r2_fastq}"
   starCommand = starCommandTemplate + "--readFilesIn #{r1_fastq} #{r2_fastq} "
   starCommand += "--outFileNamePrefix #{STAROUTDIR}/#{sample_name}"
   puts "Mapping #{sample_name}"

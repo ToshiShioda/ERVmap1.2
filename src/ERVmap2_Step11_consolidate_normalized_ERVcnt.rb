@@ -63,7 +63,7 @@ sample_names = []
 
 # Loop to merge files by columns.
 cntfiles.each do |cntfile|
-  # puts "Adding data from #{cntfile} to #{NORMERVCOUNTS}"
+  puts "Adding data from #{cntfile} to #{NORMERVCOUNTS}"
   sample_names.push(get_sample_name(cntfile))
   append_column(cntfile)
 end

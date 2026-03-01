@@ -29,7 +29,7 @@ library(yaml)
 library(edgeR)
 
 # Get configuration data
-config_data <- read_yaml("ERVmap2.yaml")
+config_data <- read_yaml("../dat/ERVmap2.yaml")
 
 # Get workind directory
 working_directory = config_data$working_directory

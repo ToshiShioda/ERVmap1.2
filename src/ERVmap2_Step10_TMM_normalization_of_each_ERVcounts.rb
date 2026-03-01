@@ -87,7 +87,7 @@ puts "Raw count files .ERVcnt found: Number= #{raw_cnt_files.length}"
 raw_cnt_files.each do |rawcntfile|
   sample_name = get_sample_name(rawcntfile)
   effective_lib_size = effective_lib_size_hash[sample_name].to_f
-  # puts "Normalizing #{sample_name}"
+  puts "Normalizing #{sample_name}"
   
   infile = File.open("#{rawcntfile}", "r")
   outfile = File.open("#{NORMERVCOUNTDIR}/#{sample_name}.norm.ERVcnt.txt", "w")
