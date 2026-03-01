@@ -74,7 +74,7 @@ puts "#################################\n"
 require "yaml"
 
 # Load ERVmap2.yaml configuration file to $parameters global hash.
-$parameters = YAML.load_file("./ERVmap2.yaml")
+$parameters = YAML.load_file("../dat/ERVmap2.yaml")
 
 =begin
 # Display loaded parameters.
