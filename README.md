@@ -1,4 +1,4 @@
-# ERVmap2 -- An improved ERVmap RNA-seq analysis tool for locus-specific evaluation of viral RNA expression from endogenous retroviruses.
+# ERVmap1.2 -- An improved ERVmap RNA-seq analysis tool for locus-specific evaluation of viral RNA expression from endogenous retroviruses.
 
 ## Description
 ERVmap2 is an updated implementation of the ERVmap tool for locus-specific evaluation of viral RNA expression from the endogenous retroviruses using Illumina RNA-seq data. The codes were written in Ruby and R.
